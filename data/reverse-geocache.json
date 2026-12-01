@@ -2890,5 +2890,13 @@
   "55.63190,13.05131": {
     "country": "SWE",
     "county": "Skåne län"
+  },
+  "62.05598,25.53669": {
+    "country": "FIN",
+    "county": "Keski-Suomi"
+  },
+  "59.30093,10.81278": {
+    "country": "NOR",
+    "county": "Østfold"
   }
 }
