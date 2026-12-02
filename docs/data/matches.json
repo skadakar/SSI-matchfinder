@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T00:28:40.848Z",
-  "count": 900,
+  "generated": "2026-12-02T04:13:50.685Z",
+  "count": 901,
   "matches": [
     {
       "id": "1170",
@@ -1774,8 +1774,8 @@
       "registrationOpen": true,
       "registrationStarts": "2026-11-30",
       "registrationDeadline": "",
-      "participants": 22,
-      "mainMatchParticipants": 22,
+      "participants": 23,
+      "mainMatchParticipants": 23,
       "maxParticipants": 72,
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/30505/",
@@ -3109,7 +3109,7 @@
       "registrationStarts": "2026-11-30",
       "registrationDeadline": "",
       "participants": 13,
-      "mainMatchParticipants": 13,
+      "mainMatchParticipants": 14,
       "maxParticipants": 30,
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/30522/",
@@ -9587,6 +9587,34 @@
       "county": "Region Hovedstaden",
       "geocodeSource": "api",
       "firstSeen": "2026-11-07"
+    },
+    {
+      "id": "963",
+      "name": "Dec. Hemmabaneserien Långhåll Klass A",
+      "date": "2026-12-01",
+      "endDate": "2026-12-31",
+      "organizer": "",
+      "discipline": "PRS Points (100p)",
+      "divisions": [
+        "Rimfire"
+      ],
+      "level": "Club",
+      "country": "SWE",
+      "city": "",
+      "venue": "",
+      "lat": null,
+      "lng": null,
+      "registrationOpen": true,
+      "registrationStarts": "2026-12-01",
+      "registrationDeadline": "2026-12-31",
+      "participants": 0,
+      "mainMatchParticipants": 0,
+      "maxParticipants": 200,
+      "waitingCount": 0,
+      "url": "https://shootnscoreit.com/event/110/963/",
+      "county": "",
+      "geocodeSource": "unknown",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "29174",
