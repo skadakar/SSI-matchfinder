@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T00:31:22.173Z",
+  "generated": "2026-12-03T04:13:11.353Z",
   "count": 879,
   "matches": [
     {
@@ -573,10 +573,10 @@
       "registrationOpen": true,
       "registrationStarts": "2026-11-16",
       "registrationDeadline": "2026-12-04",
-      "participants": 152,
+      "participants": 151,
       "mainMatchParticipants": 152,
       "maxParticipants": 160,
-      "waitingCount": 1,
+      "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/30408/",
       "county": "Gauteng",
       "geocodeSource": "cache",
@@ -1171,7 +1171,7 @@
       "participants": 15,
       "mainMatchParticipants": 16,
       "maxParticipants": 16,
-      "waitingCount": 2,
+      "waitingCount": 1,
       "url": "https://shootnscoreit.com/event/22/29148/",
       "county": "Trøndelag",
       "geocodeSource": "api",
