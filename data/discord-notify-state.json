@@ -8,10 +8,12 @@
     "Høkk riflematch:30602",
     "Høkk riflematch:30603",
     "Høkk pistol:29179",
+    "Høkk pistol:30642",
     "Høkk pistol:30579",
     "Høkk pistol:30510",
     "Høkk pistol:28353",
     "Høkk pistol:30505",
+    "Høkk pistol:30641",
     "Høkk pistol:30553",
     "Høkk pistol:29175",
     "Høkk pistol:30580",
@@ -70,6 +72,7 @@
     "Høkk pistol:29693",
     "Høkk pistol:30548",
     "Høkk pistol:1253",
+    "Høkk PCC:30643",
     "Høkk PCC:30006",
     "Høkk PCC:30007",
     "Høkk PCC:30419",
@@ -78,5 +81,5 @@
     "Høkk PCC:29967"
   ],
   "firstRunAt": "2026-07-23T22:29:01.740Z",
-  "updatedAt": "2026-12-08T16:10:48.368Z"
+  "updatedAt": "2026-12-08T20:09:40.978Z"
 }
