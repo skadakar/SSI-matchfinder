@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T00:26:15.841Z",
+  "generated": "2026-12-12T04:11:23.218Z",
   "count": 912,
   "matches": [
     {
@@ -2614,7 +2614,7 @@
       "registrationOpen": true,
       "registrationStarts": "2026-11-01",
       "registrationDeadline": "2026-12-29",
-      "participants": 12,
+      "participants": 13,
       "mainMatchParticipants": 13,
       "maxParticipants": 30,
       "waitingCount": 0,
@@ -4314,7 +4314,7 @@
       "venue": "Ahla",
       "lat": 56.51,
       "lng": 13.04,
-      "registrationOpen": false,
+      "registrationOpen": true,
       "registrationStarts": "2026-12-12",
       "registrationDeadline": "",
       "participants": 0,
@@ -10304,7 +10304,7 @@
       "participants": 150,
       "mainMatchParticipants": 260,
       "maxParticipants": 260,
-      "waitingCount": 59,
+      "waitingCount": 60,
       "url": "https://shootnscoreit.com/event/22/29464/",
       "county": "Uppsala län",
       "geocodeSource": "manual",
