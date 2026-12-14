@@ -1239,5 +1239,10 @@
   "österlens pistolklubb": {
     "lat": null,
     "lng": null
+  },
+  "60°08'04.8\"n 15°06'53.9\"e": {
+    "lat": 60.1348622,
+    "lng": 15.1161835,
+    "display": "Gräsmossens skjutbana, Gräsmossevägen, Väsmansbacken, Ludvika, Ludvika kommun, Dalarnas län, 771 94, Sverige"
   }
 }
