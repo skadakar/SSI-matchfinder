@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T00:27:24.069Z",
+  "generated": "2026-12-15T04:13:11.199Z",
   "count": 939,
   "matches": [
     {
@@ -5851,6 +5851,36 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "30684",
+      "name": "Pohjanmaa SRA Helmikuu 3",
+      "date": "2027-02-27",
+      "endDate": "",
+      "organizer": "Pohjanmaa SRA",
+      "discipline": "SRA",
+      "divisions": [
+        "Open",
+        "Standard",
+        "Military"
+      ],
+      "level": "Training",
+      "country": "FIN",
+      "city": "",
+      "venue": "",
+      "lat": 63.11704,
+      "lng": 21.76538,
+      "registrationOpen": false,
+      "registrationStarts": "2027-02-13",
+      "registrationDeadline": "",
+      "participants": 0,
+      "mainMatchParticipants": 0,
+      "maxParticipants": 40,
+      "waitingCount": 0,
+      "url": "https://shootnscoreit.com/event/22/30684/",
+      "county": "Österbotten",
+      "geocodeSource": "api",
+      "firstSeen": "2026-12-14"
+    },
+    {
       "id": "30523",
       "name": "Hankikisa 2027",
       "date": "2027-02-27",
@@ -6539,36 +6569,6 @@
       "firstSeen": "2026-10-25"
     },
     {
-      "id": "30684",
-      "name": "Pohjanmaa SRA Maaliskuu 1",
-      "date": "2027-03-13",
-      "endDate": "",
-      "organizer": "Pohjanmaa SRA",
-      "discipline": "SRA",
-      "divisions": [
-        "Open",
-        "Standard",
-        "Military"
-      ],
-      "level": "Training",
-      "country": "FIN",
-      "city": "",
-      "venue": "",
-      "lat": 63.11704,
-      "lng": 21.76538,
-      "registrationOpen": false,
-      "registrationStarts": "2027-02-27",
-      "registrationDeadline": "",
-      "participants": 0,
-      "mainMatchParticipants": 0,
-      "maxParticipants": 40,
-      "waitingCount": 0,
-      "url": "https://shootnscoreit.com/event/22/30684/",
-      "county": "Österbotten",
-      "geocodeSource": "api",
-      "firstSeen": "2026-12-14"
-    },
-    {
       "id": "1317",
       "name": "NOP Winter Steel 27 3",
       "date": "2027-03-13",
@@ -6889,7 +6889,7 @@
     },
     {
       "id": "30686",
-      "name": "Pohjanmaa SRA Maaliskuu 2",
+      "name": "Pohjanmaa SRA Maaliskuu 1",
       "date": "2027-03-20",
       "endDate": "",
       "organizer": "Pohjanmaa SRA",
