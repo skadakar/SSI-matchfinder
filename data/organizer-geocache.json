@@ -1244,5 +1244,14 @@
     "lat": 60.1348622,
     "lng": 15.1161835,
     "display": "Gräsmossens skjutbana, Gräsmossevägen, Väsmansbacken, Ludvika, Ludvika kommun, Dalarnas län, 771 94, Sverige"
+  },
+  "stora lida gård": {
+    "lat": null,
+    "lng": null
+  },
+  "lycksele": {
+    "lat": 64.6,
+    "lng": 18.166667,
+    "display": "Lycksele kommun, Västerbottens län, Sverige"
   }
 }
