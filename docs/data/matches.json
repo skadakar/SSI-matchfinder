@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T00:20:28.213Z",
+  "generated": "2026-12-17T04:09:52.823Z",
   "count": 914,
   "matches": [
     {
@@ -10903,7 +10903,7 @@
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/30645/",
       "county": "Västerbottens län",
-      "geocodeSource": "nominatim",
+      "geocodeSource": "cache",
       "firstSeen": "2026-12-17"
     },
     {
