@@ -1,6 +1,7 @@
 {
   "seen": [
     "Høkk riflematch:29971",
+    "Høkk riflematch:30742",
     "Høkk riflematch:30725",
     "Høkk riflematch:29150",
     "Høkk riflematch:29154",
@@ -9,6 +10,7 @@
     "Høkk riflematch:30706",
     "Høkk riflematch:30602",
     "Høkk riflematch:30603",
+    "Høkk pistol:30741",
     "Høkk pistol:30580",
     "Høkk pistol:26788",
     "Høkk pistol:30216",
@@ -69,6 +71,7 @@
     "Høkk pistol:30548",
     "Høkk pistol:30710",
     "Høkk pistol:1253",
+    "Høkk PCC:30743",
     "Høkk PCC:30643",
     "Høkk PCC:30652",
     "Høkk PCC:30006",
@@ -79,5 +82,5 @@
     "Høkk PCC:29967"
   ],
   "firstRunAt": "2026-07-23T22:29:01.740Z",
-  "updatedAt": "2026-12-19T08:09:49.488Z"
+  "updatedAt": "2026-12-19T12:10:28.811Z"
 }
