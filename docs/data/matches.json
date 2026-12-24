@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T04:10:13.781Z",
+  "generated": "2026-12-24T08:11:17.434Z",
   "count": 883,
   "matches": [
     {
@@ -2073,7 +2073,7 @@
       "registrationStarts": "2026-05-05",
       "registrationDeadline": "",
       "participants": 0,
-      "mainMatchParticipants": 2,
+      "mainMatchParticipants": 3,
       "maxParticipants": 20,
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/29083/",
@@ -8836,7 +8836,7 @@
       "participants": 364,
       "mainMatchParticipants": 288,
       "maxParticipants": 288,
-      "waitingCount": 196,
+      "waitingCount": 197,
       "url": "https://shootnscoreit.com/event/22/29731/",
       "county": "Uppsala län",
       "geocodeSource": "api",
