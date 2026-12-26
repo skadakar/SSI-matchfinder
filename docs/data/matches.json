@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T00:20:33.506Z",
+  "generated": "2026-12-26T04:09:51.391Z",
   "count": 881,
   "matches": [
     {
@@ -2120,7 +2120,7 @@
       "venue": "",
       "lat": 63.11704,
       "lng": 21.76538,
-      "registrationOpen": false,
+      "registrationOpen": true,
       "registrationStarts": "2026-12-26",
       "registrationDeadline": "",
       "participants": 0,
