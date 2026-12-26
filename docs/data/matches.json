@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T04:09:51.391Z",
+  "generated": "2026-12-26T08:09:55.400Z",
   "count": 881,
   "matches": [
     {
@@ -2285,6 +2285,35 @@
       "firstSeen": "2025-10-10"
     },
     {
+      "id": "1286",
+      "name": "Ipsc level 1",
+      "date": "2027-01-08",
+      "endDate": "",
+      "organizer": "",
+      "discipline": "IPSC Handgun, Pistol Caliber Carbine & PCC",
+      "divisions": [
+        "Production",
+        "Modified"
+      ],
+      "level": "Level I",
+      "country": "MYS",
+      "city": "",
+      "venue": "",
+      "lat": null,
+      "lng": null,
+      "registrationOpen": false,
+      "registrationStarts": "2027-01-10",
+      "registrationDeadline": "",
+      "participants": 0,
+      "mainMatchParticipants": 0,
+      "maxParticipants": 6,
+      "waitingCount": 0,
+      "url": "https://shootnscoreit.com/event/43/1286/",
+      "county": "",
+      "geocodeSource": "unknown",
+      "firstSeen": "2025-10-10"
+    },
+    {
       "id": "30065",
       "name": "Harjavalta  SRA pimeä cup 5/6",
       "date": "2027-01-07",
@@ -2472,8 +2501,8 @@
       "registrationOpen": true,
       "registrationStarts": "2026-12-24",
       "registrationDeadline": "",
-      "participants": 48,
-      "mainMatchParticipants": 54,
+      "participants": 49,
+      "mainMatchParticipants": 55,
       "maxParticipants": 72,
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/30506/",
@@ -16833,35 +16862,6 @@
       "county": "",
       "geocodeSource": "unknown",
       "firstSeen": "2026-11-29"
-    },
-    {
-      "id": "1286",
-      "name": "Showdown at route 272-steel challenge -5",
-      "date": "2026-12-05",
-      "endDate": "",
-      "organizer": "IPSC Ockelbo",
-      "discipline": "Steel",
-      "divisions": [
-        "PCC",
-        "Standard"
-      ],
-      "level": "Tier-1 (Local)",
-      "country": "SWE",
-      "city": "",
-      "venue": "",
-      "lat": 60.88,
-      "lng": 16.72,
-      "registrationOpen": true,
-      "registrationStarts": "2025-10-10",
-      "registrationDeadline": "",
-      "participants": 0,
-      "mainMatchParticipants": 0,
-      "maxParticipants": 45,
-      "waitingCount": 0,
-      "url": "https://shootnscoreit.com/event/30/1286/",
-      "county": "Gävleborgs län",
-      "geocodeSource": "manual",
-      "firstSeen": "2025-10-10"
     },
     {
       "id": "30479",
