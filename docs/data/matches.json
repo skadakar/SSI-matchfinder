@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T04:09:46.836Z",
+  "generated": "2026-12-27T08:10:20.624Z",
   "count": 877,
   "matches": [
     {
@@ -659,8 +659,8 @@
       "registrationOpen": true,
       "registrationStarts": "2026-12-09",
       "registrationDeadline": "",
-      "participants": 12,
-      "mainMatchParticipants": 12,
+      "participants": 13,
+      "mainMatchParticipants": 13,
       "maxParticipants": 20,
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/30/1318/",
@@ -729,7 +729,7 @@
       "registrationDeadline": "",
       "participants": 0,
       "mainMatchParticipants": 0,
-      "maxParticipants": 12,
+      "maxParticipants": 14,
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/30806/",
       "county": "Kalmar län",
@@ -4068,7 +4068,7 @@
       "participants": 70,
       "mainMatchParticipants": 112,
       "maxParticipants": 112,
-      "waitingCount": 14,
+      "waitingCount": 16,
       "url": "https://shootnscoreit.com/event/22/30671/",
       "county": "",
       "geocodeSource": "unknown",
