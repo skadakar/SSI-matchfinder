@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T00:21:02.339Z",
+  "generated": "2026-12-30T04:10:27.297Z",
   "count": 899,
   "matches": [
     {
@@ -1358,8 +1358,8 @@
       "registrationOpen": true,
       "registrationStarts": "2026-12-27",
       "registrationDeadline": "2027-01-05",
-      "participants": 7,
-      "mainMatchParticipants": 7,
+      "participants": 8,
+      "mainMatchParticipants": 8,
       "maxParticipants": 8,
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/29176/",
@@ -3722,7 +3722,7 @@
       "participants": 32,
       "mainMatchParticipants": 54,
       "maxParticipants": 54,
-      "waitingCount": 3,
+      "waitingCount": 4,
       "url": "https://shootnscoreit.com/event/22/29977/",
       "county": "Agder",
       "geocodeSource": "manual",
@@ -4234,7 +4234,7 @@
       "registrationStarts": "2026-12-12",
       "registrationDeadline": "2027-02-09",
       "participants": 0,
-      "mainMatchParticipants": 16,
+      "mainMatchParticipants": 17,
       "maxParticipants": 50,
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/30007/",
