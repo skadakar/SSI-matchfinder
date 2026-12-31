@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T00:20:57.176Z",
+  "generated": "2026-12-31T04:10:13.781Z",
   "count": 883,
   "matches": [
     {
@@ -3365,7 +3365,7 @@
       "participants": 4,
       "mainMatchParticipants": 0,
       "maxParticipants": 81,
-      "waitingCount": 0,
+      "waitingCount": 1,
       "url": "https://shootnscoreit.com/event/22/30852/",
       "county": "Södermanlands län",
       "geocodeSource": "inherited",
@@ -4527,10 +4527,10 @@
       "registrationOpen": false,
       "registrationStarts": "2027-01-15",
       "registrationDeadline": "2027-02-22",
-      "participants": 1,
+      "participants": 4,
       "mainMatchParticipants": 0,
       "maxParticipants": 81,
-      "waitingCount": 0,
+      "waitingCount": 1,
       "url": "https://shootnscoreit.com/event/22/30853/",
       "county": "Södermanlands län",
       "geocodeSource": "inherited",
@@ -10606,7 +10606,7 @@
       "registrationStarts": "2026-12-24",
       "registrationDeadline": "",
       "participants": 65,
-      "mainMatchParticipants": 63,
+      "mainMatchParticipants": 64,
       "maxParticipants": 110,
       "waitingCount": 0,
       "url": "https://shootnscoreit.com/event/22/29787/",
